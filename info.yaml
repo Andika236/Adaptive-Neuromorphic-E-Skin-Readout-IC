@@ -9,9 +9,9 @@ project:
 # Pin Data 
 # ======================================================
 pins:
-  - name: vdd!
+  - name: vdd
     io_type: power
-  - name: gnd!
+  - name: gnd
     io_type: ground
   - name: clk
     io_type: input_cmos
