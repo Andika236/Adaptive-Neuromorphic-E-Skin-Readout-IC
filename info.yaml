@@ -2,11 +2,12 @@ project:
   title: "Adaptive-Neuromorphic-E-Skin-Readout-IC"
   team: "SneakyGolem"
   discord: "ugie8443, jeanette"
-  description: "Low-Power Adaptive Threshold Neuromorphic Interface for MEMS-Based Electronic"
+  description: "Low-Power Adaptive Threshold Neuromorphic Interface for MEMS-Based Electronic Skin"
   lvs_config: "lvs_config.json"
   export_control: "Export_Control_GF_Rev8.2.docx"
+
 # ======================================================
-# Pin Data 
+# Pin Data
 # ======================================================
 pins:
   - name: vdd
