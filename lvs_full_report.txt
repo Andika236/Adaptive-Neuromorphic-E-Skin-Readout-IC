@@ -1,0 +1,261 @@
+
+Circuit 1 cell pfet_03v3 and Circuit 2 cell pfet_03v3 are black boxes.
+Warning: Equate pins:  cell pfet_03v3 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell pfet_03v3 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: pfet_03v3                       |Circuit 2: pfet_03v3                       
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes pfet_03v3 and pfet_03v3 are equivalent.
+
+Circuit 1 cell nfet_03v3 and Circuit 2 cell nfet_03v3 are black boxes.
+Warning: Equate pins:  cell nfet_03v3 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell nfet_03v3 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: nfet_03v3                       |Circuit 2: nfet_03v3                       
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes nfet_03v3 and nfet_03v3 are equivalent.
+
+Circuit 1 cell cap_mim_2f0_m4m5_noshield and Circuit 2 cell cap_mim_2f0fF are black boxes.
+Warning: Equate pins:  cell cap_mim_2f0_m4m5_noshield is a placeholder, treated as a black box.
+Warning: Equate pins:  cell cap_mim_2f0fF is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: cap_mim_2f0_m4m5_noshield       |Circuit 2: cap_mim_2f0fF                   
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes cap_mim_2f0_m4m5_noshield and cap_mim_2f0fF are equivalent.
+
+Circuit 1 cell ppolyf_u and Circuit 2 cell ppolyf_u are black boxes.
+Warning: Equate pins:  cell ppolyf_u is a placeholder, treated as a black box.
+Warning: Equate pins:  cell ppolyf_u is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: ppolyf_u                        |Circuit 2: ppolyf_u                        
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes ppolyf_u and ppolyf_u are equivalent.
+
+Circuit 1 cell nfet_05v0 and Circuit 2 cell nfet_05v0 are black boxes.
+Warning: Equate pins:  cell nfet_05v0 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell nfet_05v0 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: nfet_05v0                       |Circuit 2: nfet_05v0                       
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes nfet_05v0 and nfet_05v0 are equivalent.
+
+Circuit 1 cell pfet_05v0 and Circuit 2 cell pfet_05v0 are black boxes.
+Warning: Equate pins:  cell pfet_05v0 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell pfet_05v0 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: pfet_05v0                       |Circuit 2: pfet_05v0                       
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes pfet_05v0 and pfet_05v0 are equivalent.
+Flattening unmatched subcell inverter in circuit clockril (0)(7 instances)
+Flattening unmatched subcell norgate in circuit clockril (0)(2 instances)
+Flattening unmatched subcell cap_mim_2p0fF_6CLKVM in circuit clockril (0)(2 instances)
+Flattening unmatched subcell ppolyf_u_PEDVFJ in circuit clockril (0)(2 instances)
+Flattening unmatched subcell invril in circuit clockril (1)(7 instances)
+Flattening unmatched subcell nor2 in circuit clockril (1)(2 instances)
+
+Subcircuit summary:
+Circuit 1: clockril                        |Circuit 2: clockril                        
+-------------------------------------------|-------------------------------------------
+nfet_03v3 (11)                             |nfet_03v3 (11)                             
+pfet_03v3 (11)                             |pfet_03v3 (11)                             
+cap_mim_2f0_m4m5_noshield (2)              |cap_mim_2f0fF (2)                          
+ppolyf_u (2)                               |ppolyf_u (2)                               
+Number of devices: 26                      |Number of devices: 26                      
+Number of nets: 17 **Mismatch**            |Number of nets: 16 **Mismatch**            
+---------------------------------------------------------------------------------------
+NET mismatches: Class fragments follow (with fanout counts):
+Circuit 1: clockril                        |Circuit 2: clockril                        
+
+---------------------------------------------------------------------------------------
+Net: GND                                   |Net: gnd                                   
+  nfet_03v3/(1|3) = 11                     |  nfet_03v3/(1|3) = 11                     
+  nfet_03v3/4 = 11                         |  nfet_03v3/4 = 11                         
+  cap_mim_2f0_m4m5_noshield/2 = 1          |  cap_mim_2f0fF/2 = 2                      
+  ppolyf_u/3 = 2                           |  ppolyf_u/3 = 2                           
+                                           |                                           
+Net: m2_8326_n17070#                       |(no matching net)                          
+  cap_mim_2f0_m4m5_noshield/2 = 1          |                                           
+---------------------------------------------------------------------------------------
+Netlists do not match.
+Port matching may fail to disambiguate symmetries.
+  Flattening non-matched subcircuits clockril clockril
+
+Subcircuit summary:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__tiel   |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__tiel   
+-------------------------------------------|-------------------------------------------
+nfet_05v0 (1)                              |nfet_05v0 (1)                              
+pfet_05v0 (1)                              |pfet_05v0 (1)                              
+Number of devices: 2                       |Number of devices: 2                       
+Number of nets: 6                          |Number of nets: 6                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__tiel   |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__tiel   
+-------------------------------------------|-------------------------------------------
+VSS                                        |VSS                                        
+ZN                                         |ZN                                         
+VPW                                        |VPW                                        
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__tiel and gf180mcu_fd_sc_mcu7t5v0__tiel are equivalent.
+Flattening unmatched subcell ppolyf_u_9H3LNU$1$1 in circuit io_secondary_5p0 (0)(1 instance)
+Flattening unmatched subcell diode_nd2ps_06v0_MV3SZ3$1$1 in circuit io_secondary_5p0 (0)(1 instance)
+Flattening unmatched subcell diode_pd2nw_06v0_5DG9HC$1$1 in circuit io_secondary_5p0 (0)(1 instance)
+
+Class io_secondary_5p0 (0):  Merged 6 parallel devices.
+Class io_secondary_5p0 (1):  Merged 6 parallel devices.
+Subcircuit summary:
+Circuit 1: io_secondary_5p0                |Circuit 2: io_secondary_5p0                
+-------------------------------------------|-------------------------------------------
+ppolyf_u (1)                               |ppolyf_u (1)                               
+diode_nd2ps_06v0 (4->1)                    |diode_nd2ps_06v0 (4->1)                    
+diode_pd2nw_06v0 (4->1)                    |diode_pd2nw_06v0 (4->1)                    
+Number of devices: 3                       |Number of devices: 3                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: io_secondary_5p0                |Circuit 2: io_secondary_5p0                
+-------------------------------------------|-------------------------------------------
+ASIG5V                                     |ASIG5V                                     
+VSS                                        |VSS                                        
+to_gate                                    |to_gate                                    
+VDD                                        |VDD                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes io_secondary_5p0 and io_secondary_5p0 are equivalent.
+Flattening unmatched subcell top1 in circuit top (0)(1 instance)
+Flattening unmatched subcell nfet_03v3_LH5LWX in circuit top (0)(1 instance)
+Flattening unmatched subcell pfet_03v3_B9R8YJ in circuit top (0)(1 instance)
+Flattening unmatched subcell nfet_03v3_CFVWF7 in circuit top (0)(1 instance)
+Flattening unmatched subcell nfet_03v3_2PXVBG in circuit top (0)(3 instances)
+Flattening unmatched subcell cap_mim_2p0fF_RYYFPA in circuit top (0)(1 instance)
+Flattening unmatched subcell pfet_03v3_R7NVH7 in circuit top (0)(3 instances)
+Flattening unmatched subcell nfet_03v3_K2E6BN in circuit top (0)(3 instances)
+Flattening unmatched subcell cap_mim_2p0fF_MCCP3T in circuit top (0)(1 instance)
+Flattening unmatched subcell top1add2 in circuit top (0)(1 instance)
+Flattening unmatched subcell pfet_03v3_R7NVH7 in circuit top (0)(3 instances)
+Flattening unmatched subcell nfet_03v3_K2E6BN in circuit top (0)(3 instances)
+Flattening unmatched subcell cvc in circuit top (0)(1 instance)
+Flattening unmatched subcell cvc_core in circuit top (1)(1 instance)
+Flattening unmatched subcell at_lif_fixed1 in circuit top (1)(1 instance)
+
+Class top (0):  Merged 3 parallel devices.
+Subcircuit summary:
+Circuit 1: top                             |Circuit 2: top                             
+-------------------------------------------|-------------------------------------------
+nfet_03v3 (27->24)                         |nfet_03v3 (24)                             
+pfet_03v3 (20)                             |pfet_03v3 (20)                             
+cap_mim_2f0_m4m5_noshield (4)              |cap_mim_2f0fF (4)                          
+ppolyf_u (2)                               |ppolyf_u (2)                               
+Number of devices: 50                      |Number of devices: 50                      
+Number of nets: 28                         |Number of nets: 28                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: top                             |Circuit 2: top                             
+-------------------------------------------|-------------------------------------------
+VSUBS                                      |gnd **Mismatch**                           
+top1_0/Vbiadapt                            |Vbiadapt **Mismatch**                      
+top1_0/Vleak                               |Vleak **Mismatch**                         
+clockril_0/CLK                             |CLK **Mismatch**                           
+cvc_0/Sense_A                              |SenseA **Mismatch**                        
+top1_0/Vadapt                              |Vadapt **Mismatch**                        
+top1_0/Vout                                |Vout **Mismatch**                          
+cvc_0/VDD                                  |vdd **Mismatch**                           
+top1_0/Vmem                                |Vmem **Mismatch**                          
+---------------------------------------------------------------------------------------
+Cell pin lists for top and top altered to match.
+Device classes top and top are equivalent.
+
+Cell B29_D (0) disconnected node: ST_IN
+Cell B29_D (1) disconnected node: ST_IN
+Subcircuit summary:
+Circuit 1: B29_D                           |Circuit 2: B29_D                           
+-------------------------------------------|-------------------------------------------
+gf180mcu_fd_sc_mcu7t5v0__tiel (11)         |gf180mcu_fd_sc_mcu7t5v0__tiel (11)         
+io_secondary_5p0 (6)                       |io_secondary_5p0 (6)                       
+top (1)                                    |top (1)                                    
+Number of devices: 18                      |Number of devices: 18                      
+Number of nets: 26                         |Number of nets: 26                         
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: B29_D                           |Circuit 2: B29_D                           
+-------------------------------------------|-------------------------------------------
+vdd                                        |vdd                                        
+gnd                                        |gnd                                        
+clk                                        |clk                                        
+SenseA                                     |SenseA                                     
+Vbiadapt                                   |Vbiadapt                                   
+Vmem                                       |Vmem                                       
+Vadapt                                     |Vadapt                                     
+Vleak                                      |Vleak                                      
+Vout                                       |Vout                                       
+clk_PU                                     |clk_PU                                     
+clk_PD                                     |clk_PD                                     
+ST_CS                                      |ST_CS                                      
+ST_SL                                      |ST_SL                                      
+ST_IE                                      |ST_IE                                      
+ST_OE                                      |ST_OE                                      
+ST_PU                                      |ST_PU                                      
+ST_PD                                      |ST_PD                                      
+ST_OUT                                     |ST_OUT                                     
+ST_PDRV0                                   |ST_PDRV0                                   
+ST_PDRV1                                   |ST_PDRV1                                   
+ST_IN                                      |ST_IN                                      
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes B29_D and B29_D are equivalent.
+
+Final result: Circuits match uniquely.
+.
