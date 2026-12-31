@@ -17,21 +17,21 @@ pins:
     io_type: input_cmos
   - name: SenseA
     io_type: analog
-    secondary_esd: false
+    secondary_esd: true
   - name: Vbiadapt
     io_type: analog
-    secondary_esd: false
+    secondary_esd: true
   - name: Vleak
     io_type: analog
-    secondary_esd: false
+    secondary_esd: true
   - name: Vmem
     io_type: analog
-    secondary_esd: false
+    secondary_esd: true
   - name: Vadapt
     io_type: analog
-    secondary_esd: false
+    secondary_esd: true
   - name: ST
     io_type: bidirectional
   - name: Vout
     io_type: analog
-    secondary_esd: false
+    secondary_esd: true
