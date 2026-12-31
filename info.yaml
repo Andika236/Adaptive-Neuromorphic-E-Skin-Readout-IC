@@ -31,7 +31,7 @@ pins:
     io_type: analog
     secondary_esd: false
   - name: ST
-    io_type: output_cmos
+    io_type: bidirectional
   - name: Vout
     io_type: analog
     secondary_esd: false
